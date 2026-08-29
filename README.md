@@ -1,5 +1,12 @@
-## Hi there 👋
+## Hi Nama saya Benidiktus Guintolin (Guin)
 
+Mahasiswa Rekayasa Sistem Komputer Angkatan 2026 Universitas Tanjungpura
+
+About Me
+- Saya menyukai Bermain game-game simulator dan memodifikasi berbagai fiturnya
+- Saya sangat menyukai menonton film-film drama festival
+- Saya sangat tertarik dengan bidang it terutama di ilmu software engineering
+---
 <!--
 **BenidiktusGuin/BenidiktusGuin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
