@@ -1,12 +1,10 @@
-## Hi Nama saya Benidiktus Guintolin (Guin)
-
-Mahasiswa Rekayasa Sistem Komputer Angkatan 2026 Universitas Tanjungpura
+##Computer Systems Engineering Student, Class of 2026, Universitas Tanjungpura
 
 About Me
-- Saya menyukai Bermain game-game simulator dan memodifikasi berbagai fiturnya
-- Saya sangat menyukai menonton film-film drama festival
-- Saya sangat tertarik dengan bidang it terutama di ilmu software engineering
----
+
+I enjoy playing simulator games and modifying their various features.
+I have a strong interest in watching festival-style drama films.
+I am deeply interested in the field of IT, particularly in software engineering.
 <!--
 **BenidiktusGuin/BenidiktusGuin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
